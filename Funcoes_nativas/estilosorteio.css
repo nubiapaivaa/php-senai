@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: rgb(255, 168, 216);
+    padding: 20px;
+}
+
+form {
+    margin: 20px 0;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 16px;
+    background: hotpink;
+    color: rgb(132, 0, 70);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: hotpink;
+}
